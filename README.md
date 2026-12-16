@@ -1,2 +1,2 @@
-# Python-Project
-in this reprository you will get my my end to end project of python
+# Python Project
+Analyze Diwali sales data to improve customer experience and sales
